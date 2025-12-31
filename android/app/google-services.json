@@ -1,0 +1,73 @@
+{
+  "project_info": {
+    "project_number": "24903150595",
+    "project_id": "dailytallyc",
+    "storage_bucket": "dailytallyc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24903150595:android:09039ca1eef6bdf2f33236",
+        "android_client_info": {
+          "package_name": "com.crafttech.dailytally"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "24903150595-0el5tugu4dqc7mradmojqcl8srjrb5rm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crafttech.dailytally",
+            "certificate_hash": "67c463f65528531f299ab1dd8b21a6673174ccf5"
+          }
+        },
+        {
+          "client_id": "24903150595-18ueogmngd7hnj5b049gph715d2amhbk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crafttech.dailytally",
+            "certificate_hash": "9370d5cd2f22934f1829abe32e15ee523dcff59a"
+          }
+        },
+        {
+          "client_id": "24903150595-7j93kjh4fro326pihei8hcppt33jcmkf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crafttech.dailytally",
+            "certificate_hash": "6c8f9970b25621f573ac2a615556f4e0b1d35298"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtiLyew8NqY_58eD1NkFIsmCzzMnpNtYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24903150595:android:930f7b88ef7317cff33236",
+        "android_client_info": {
+          "package_name": "com.crafttech_admin.crafttech_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtiLyew8NqY_58eD1NkFIsmCzzMnpNtYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
